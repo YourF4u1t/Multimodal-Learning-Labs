@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>知寻 · SeekNote</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <div id="shell">
+      <aside id="nav"></aside>
+      <div id="body">
+        <header id="head"></header>
+        <main id="main" aria-live="polite">正在打开资料库…</main>
+      </div>
+    </div>
+    <dialog id="pop"></dialog>
+    <dialog id="read"></dialog>
+    <input
+      type="file"
+      id="upload"
+      multiple
+      hidden
+      accept=".pdf,.jpeg,.jpg,.webp,.png,.tiff,.tif,.bmp"
+    />
+    <div id="drop" hidden>松开以导入论文和图片</div>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
